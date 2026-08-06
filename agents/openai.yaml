@@ -1,0 +1,4 @@
+interface:
+  display_name: "Captable Skill"
+  short_description: "构建并审计增资、混合新老股及协议反摊薄股权结构"
+  default_prompt: "使用 $captable 核对融资交易，按每次触发发行确认发行前OS，分离新股与老股，并复核连续反摊薄及最终股权结构。"
