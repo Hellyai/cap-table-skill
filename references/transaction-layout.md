@@ -1,5 +1,7 @@
 # Transaction-Schedule Cap Table Layout
 
+The sections below describe logical calculation blocks. Use the sheet order and presentation in `output-style.md` for the delivered workbook. Combine these blocks under 计算逻辑 where the output template places them. Keep dedicated calculation or audit sheets only where the transaction requires them.
+
 ## Recommended sheets
 
 1. `输入与口径` — controlling terms, sources, units, precision, tolerances, and as-of state.
@@ -159,12 +161,3 @@ At minimum include:
 - state-registry completeness and final-sheet title/scope consistency.
 
 When anti-dilution applies, include every dedicated check in `anti-dilution.md`.
-
-## Style
-
-- Dark blue title rows with white text; light blue headers.
-- Yellow fill and blue font for editable inputs.
-- Black font for formulas and green font for same-workbook links.
-- Strong top border on totals and visible status cells.
-- Four to six decimals for registered capital, matching the legal source.
-- Four decimals for legal ownership percentages unless the source requires otherwise.

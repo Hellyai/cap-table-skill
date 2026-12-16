@@ -96,25 +96,21 @@ For blended mixed transactions and anti-dilution, also run every check in the ap
 
 Default to `dual-use`:
 
+Read `references/output-style.md` and start Excel deliverables from `assets/CapTable-脱密输出范本.xlsx` unless the user specifies another format. The default workbook presents any applicable investor scenario, the full-round post-closing legal-holder schedule, and the calculation logic in this order.
+
 - **Internal calculation view:** source-rich, formula-driven, full precision, scenarios, transfer matrix, mappings, state registry, and checks.
 - **Agreement schedule view:** concise, one row per legal holder, using agreed registration precision.
 
 Never silently mix pre-closing, post-financing, post-anti-dilution, and post-transfer states.
 
-## Formatting
-
-- Hide gridlines when explicit table structure is used.
-- Use dark blue title rows, light blue headers, yellow fill with blue font for editable inputs, black font for formulas, and green font for same-workbook links.
-- Match source precision; default to `#,##0.000000` for registered capital and `0.0000%` for legal ownership.
-- Put totals and model status in clearly bordered rows.
-- Freeze headers on long sheets.
-
 ## Resources
 
 - `references/formulas.md`: ordinary and mixed-transaction formulas and precision rules.
+- `references/output-style.md`: default Excel page order, column order, visual formatting, and delivery checks.
+- `assets/CapTable-脱密输出范本.xlsx`: sanitized, formula-linked example workbook.
 - `references/transaction-layout.md`: workbook structure, legal schedule, transfer matrix, mappings, and state registry.
 - `references/mixed-new-secondary.md`: mandatory protocol for blended new-money plus secondary transactions.
 - `references/anti-dilution.md`: mandatory protocol for agreement-driven anti-dilution.
-- `scripts/build_template.mjs`: starter workbook for ordinary cap tables.
+- `scripts/build_template.mjs`: copies the sanitized starter workbook to a new output file.
 - `scripts/mixed_new_secondary_calc.mjs`: deterministic mixed-transaction allocation and tie-out checker.
 - `scripts/anti_dilution_calc.mjs`: deterministic sequential weighted-average adjustment checker.
